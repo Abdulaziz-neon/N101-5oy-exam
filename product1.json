@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 15 Pro (128GB)",
+    "category": "phone",
+    "description": "Apple’ning eng so‘nggi flagmani — kuchli A17 chip bilan.",
+    "price_usd": 1099,
+    "currency": "USD",
+    "brand": "Apple",
+    "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/iphone-15-pro-finish-select-202309-6-7inch-bluetitanium?wid=940&hei=1112&fmt=png-alpha&.v=1692895503767"
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24 Ultra (256GB)",
+    "category": "phone",
+    "description": "120Hz AMOLED ekran va S-Pen bilan birgalikda ishlaydi.",
+    "price_usd": 1299,
+    "currency": "USD",
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/levant/2401/gallery/levant-galaxy-s24-ultra-sm-s928bzahmea-thumb-539255482"
+  },
+  {
+    "id": 3,
+    "name": "Tesla Model 3 2025",
+    "category": "car",
+    "description": "To‘liq elektr sedan — 500km masofa, avtopilot bilan.",
+    "price_usd": 38990,
+    "currency": "USD",
+    "brand": "Tesla",
+    "image": "https://tesla-cdn.thron.com/delivery/public/image/tesla/f3d6bcbf-94b8-4475-8d93-0c780bd62eb9/bvlatuR/std/2880x1800/Desktop-Model3"
+  },
+  {
+    "id": 4,
+    "name": "LG Smart TV 55\" OLED Evo",
+    "category": "tv",
+    "description": "Ultra HD 4K OLED televizor, a9 chip bilan.",
+    "price_usd": 1499,
+    "currency": "USD",
+    "brand": "LG",
+    "image": "https://www.lg.com/content/dam/channel/wcms/uk/images/tvs/oled55c31la/gallery/OLED55C31LA_Gallery_1-1100x730.jpg"
+  },
+  {
+    "id": 5,
+    "name": "HP Pavilion 15 Laptop (Intel i7, 16GB)",
+    "category": "laptop",
+    "description": "Ish va o‘qish uchun eng qulay noutbuk.",
+    "price_usd": 899,
+    "currency": "USD",
+    "brand": "HP",
+    "image": "https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c08736268.png"
+  },
+  {
+    "id": 6,
+    "name": "Apple MacBook Air M3 (2024)",
+    "category": "laptop",
+    "description": "M3 chip bilan ishlovchi yengil va kuchli noutbuk.",
+    "price_usd": 1199,
+    "currency": "USD",
+    "brand": "Apple",
+    "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/macbook-air-13-midnight-gallery1-202402"
+  },
+  {
+    "id": 7,
+    "name": "Sony Alpha A7 IV Camera",
+    "category": "camera",
+    "description": "Full-frame professional kamera, 33MP, 4K video.",
+    "price_usd": 2499,
+    "currency": "USD",
+    "brand": "Sony",
+    "image": "https://cdn.sony.ru/products/photo/ILCE7M4/primary/image1.png"
+  },
+  {
+    "id": 8,
+    "name": "Dyson V15 Detect Cordless Vacuum",
+    "category": "vacuum",
+    "description": "Eng kuchli changyutgich — lazerli chang aniqlash texnologiyasi bilan.",
+    "price_usd": 749,
+    "currency": "USD",
+    "brand": "Dyson",
+    "image": "https://www.dyson.com/content/dam/dyson/images/products/vacuum-cleaners/v15-detect/dyson-v15-detect-gallery-1.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Philips HR3652 Blender",
+    "category": "appliance",
+    "description": "Avance Collection blender — 1400W quvvatda.",
+    "price_usd": 179,
+    "currency": "USD",
+    "brand": "Philips",
+    "image": "https://www.philips.com/c-dam/b2c/category-pages/household/blenders/hr3652_00r1/avance-collection-blender-hr3652_00r1-productimage.png"
+  },
+  {
+    "id": 10,
+    "name": "Bosch Serie 6 Washing Machine",
+    "category": "appliance",
+    "description": "8kg, inverter motor, energiya tejovchi kir yuvish mashinasi.",
+    "price_usd": 699,
+    "currency": "USD",
+    "brand": "Bosch",
+    "image": "https://media3.bosch-home.com/Product_Shots/600x600/MCSA02139024_WAU28S80GB_def.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Samsung RF28R7351SR Refrigerator",
+    "category": "appliance",
+    "description": "French door dizayn, 3 kamerali muzlatgich.",
+    "price_usd": 2399,
+    "currency": "USD",
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/levant/rs62r5001m9rs-lev-frontsilver-179201430"
+  },
+  {
+    "id": 12,
+    "name": "Canon PIXMA G7020 Printer",
+    "category": "printer",
+    "description": "Wi-Fi printer, skaner, kopir va faks funksiyalari bilan.",
+    "price_usd": 349,
+    "currency": "USD",
+    "brand": "Canon",
+    "image": "https://m.media-amazon.com/images/I/81RwEjjp5BL._AC_SL1500_.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Xiaomi Mi Smart Air Conditioner 1.5HP",
+    "category": "ac",
+    "description": "Wi-Fi boshqaruvli, energiya tejamkor konditsioner.",
+    "price_usd": 459,
+    "currency": "USD",
+    "brand": "Xiaomi",
+    "image": "https://cdn-files.kimovil.com/default/0005/29/thumb_428814_default_big.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Apple Watch Ultra 2",
+    "category": "watch",
+    "description": "Titanium korpusli smart soat, GPS va 100m suv o‘tkazmaydi.",
+    "price_usd": 799,
+    "currency": "USD",
+    "brand": "Apple",
+    "image": "https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/MR9W3ref_VW_34FR+watch-case-49-titanium-ultra2_VW_34FR+watch-face-49-alpine-snow-ultra2_VW_34FR_GEO_US?wid=940&hei=1112&fmt=png-alpha&.v=1693535342171"
+  },
+  {
+    "id": 15,
+    "name": "Dell UltraSharp 27 Monitor (4K)",
+    "category": "monitor",
+    "description": "27\" Ultra HD IPS monitor, USB-C bilan.",
+    "price_usd": 649,
+    "currency": "USD",
+    "brand": "Dell",
+    "image": "https://i.dell.com/sites/csimages/Master_Imagery/all/ultrasharp_27_u2723qe_monitor_front.png"
+  },
+  {
+    "id": 16,
+    "name": "Sony WH-1000XM5 Headphones",
+    "category": "audio",
+    "description": "Premium shovqin o‘chirish funksiyasiga ega quloqchinlar.",
+    "price_usd": 399,
+    "currency": "USD",
+    "brand": "Sony",
+    "image": "https://cdn.sony.ru/products/audio/WH1000XM5/primary/image1.png"
+  },
+  {
+    "id": 17,
+    "name": "Panasonic NI-WL600 Cordless Iron",
+    "category": "appliance",
+    "description": "Simlarsiz bug‘li dazmol, 360° buriluvchan taglik bilan.",
+    "price_usd": 129,
+    "currency": "USD",
+    "brand": "Panasonic",
+    "image": "https://www.panasonic.com/content/dam/pim/au/en/NI/NI-WL/NI-WL600/NI-WL600K_product_main.jpg"
+  },
+  {
+    "id": 18,
+    "name": "DeLonghi Magnifica Coffee Machine",
+    "category": "appliance",
+    "description": "Avtomatik espresso va kapuchino tayyorlagich.",
+    "price_usd": 899,
+    "currency": "USD",
+    "brand": "DeLonghi",
+    "image": "https://m.media-amazon.com/images/I/71TzW0M+TJL._AC_SL1500_.jpg"
+  },
+  {
+    "id": 19,
+    "name": "Samsung Galaxy Tab S9 Ultra",
+    "category": "tablet",
+    "description": "14.6\" AMOLED ekran, S-Pen bilan, Snapdragon 8 Gen 2 chipli.",
+    "price_usd": 1199,
+    "currency": "USD",
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/levant/galaxy-tab-s9-ultra-sm-x910nzaamea-frontgray-thumb-538502760"
+  },
+  {
+    "id": 20,
+    "name": "Dyson Supersonic Hair Dryer",
+    "category": "appliance",
+    "description": "Professional darajadagi soch quritgich, sovuq havo rejimi bilan.",
+    "price_usd": 429,
+    "currency": "USD",
+    "brand": "Dyson",
+    "image": "https://www.dyson.com/content/dam/dyson/images/products/hair-care/supersonic/hd07/hd07-gallery-1.jpg"
+  }
+]

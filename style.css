@@ -1,0 +1,45 @@
+* {
+    transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-2px);
+}
+
+.bg-white {
+    background-color: #ffffff;
+}
+
+button:hover .fa-heart {
+    transform: scale(1.1);
+    transition: transform 0.2s ease;
+}
+
+button[onclick*="addToCart"]:hover:not(:disabled) {
+    border-color: #60a5fa !important;
+    background-color: #eff6ff !important;
+    transform: scale(1.05);
+}
+

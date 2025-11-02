@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zon.uz - Интернет магазин</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50">
+    <div class="bg-gray-700 text-white text-sm py-2">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center gap-6">
+                <div class="flex items-center gap-1">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Город</span>
+                    <a href="#" class="hover:underline">Ташкент</a>
+                </div>
+                <a href="#" class="flex items-center gap-1 hover:underline">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>Продавайте на Zon.uz</span>
+                </a>
+                <a href="#" class="flex items-center gap-1 hover:underline">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Покупать как юрлицо</span>
+                </a>
+                <a href="#" class="flex items-center gap-1 hover:underline">
+                    <span>Помощь</span>
+                    <i class="fas fa-chevron-down text-xs"></i>
+                </a>
+                <a href="#" class="hover:underline">Контакты</a>
+            </div>
+            <div class="flex items-center gap-2">
+                <i class="fas fa-phone"></i>
+                <span>+998-78 555-35-00</span>
+                <a href="#" class="bg-blue-600 hover:bg-blue-700 px-4 py-1 rounded">Войти</a>
+            </div>
+        </div>
+    </div>
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center gap-4">
+
+                <div class="flex items-center gap-2">
+                    <a href="index.html" class="text-2xl font-bold text-blue-600">zon.uz</a>
+                </div>
+                <button class="bg-gray-100 hover:bg-gray-200 px-4 py-2 rounded flex items-center gap-2 border border-gray-300">
+                    <i class="fas fa-th"></i>
+                    <span>Каталог</span>
+                </button>
+                <div class="flex-1 flex items-center">
+                    <input type="text" placeholder="Найти товары" 
+                        class="w-full px-4 py-2 border border-gray-300 rounded-l-lg focus:outline-none focus:border-blue-500">
+                    <button class="bg-gray-100 hover:bg-gray-200 px-6 py-2 rounded-r-lg border border-l-0 border-gray-300">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="favorites.html" class="relative text-gray-700 hover:text-red-500 transition-colors" title="Избранное">
+                        <i class="fas fa-heart text-xl"></i>
+                        <span id="favoritesCount" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center hidden">0</span>
+                    </a>
+                    <a href="cart.html" class="relative">
+                        <i class="fas fa-shopping-cart text-xl text-gray-700"></i>
+                        <span id="cartCount" class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span>
+                    </a>
+                    <div class="flex items-center gap-1">
+                        <i class="fas fa-globe"></i>
+                        <span>RU</span>
+                        <i class="fas fa-chevron-down text-xs"></i>
+                    </div>
+                    <i class="fas fa-ellipsis-v text-xl text-gray-700"></i>
+                    <a href="admin.html" class="text-gray-700 hover:text-blue-600 mr-2" title="Админ панель">
+                        <i class="fas fa-user-shield text-xl"></i>
+                    </a>
+                    <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded">Войти</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="container mx-auto px-4 py-8">
+        <h2 class="text-3xl font-bold mb-6">Популярные</h2>
+        <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 gap-4">
+        </div>
+    </div>
+    <footer class="bg-white border-t border-gray-200 mt-12">
+        <div class="container mx-auto px-4 py-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Контакты</h3>
+                    <div class="space-y-2 text-sm">
+                        <p><span class="font-semibold">Call-центр:</span> +998-78 555-35-00</p>
+                        <p><span class="font-semibold">Эл. почта:</span> info@zon.uz</p>
+                        <div class="mt-4">
+                            <p class="font-semibold mb-2">График работы:</p>
+                            <p>В будние: с 09:00 до 18:00</p>
+                            <p>Суббота: с 09:00 до 18:00</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Мы в социальных сетях</h3>
+                    <div class="flex gap-4 mb-6">
+                        <a href="#" class="text-blue-500 text-2xl hover:text-blue-700"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="text-red-600 text-2xl hover:text-red-800"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="text-pink-600 text-2xl hover:text-pink-800"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-blue-700 text-2xl hover:text-blue-900"><i class="fab fa-facebook"></i></a>
+                    </div>
+                    <div class="flex gap-4 mb-4">
+                        <div class="bg-gray-100 px-4 py-2 rounded">Payme</div>
+                        <div class="bg-gray-100 px-4 py-2 rounded">CLICK</div>
+                    </div>
+                    <p class="text-xs text-gray-500">Интернет магазин Zon.uz 2017-2024. Все права защищены</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Компания</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-blue-600 hover:underline">О нас</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Реквизиты</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Контакты</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Вакансии</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Карта сайта</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Публичная оферта</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Помощь</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-blue-600 hover:underline">Вопросы и ответы</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Условия рассрочки</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Способ оплаты</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Доставка</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Возврат товаров</a></li>
+                        <li><a href="#" class="text-blue-600 hover:underline">Сервисные центры</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

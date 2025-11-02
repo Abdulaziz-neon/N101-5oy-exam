@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ панель - Zon.uz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50">
+    <header class="bg-blue-900 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-4">
+                    <a href="index.html" class="text-2xl font-bold">Zon.uz</a>
+                    <span class="text-lg opacity-75">Админ панель</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="index.html" class="hover:underline flex items-center gap-2">
+                        <i class="fas fa-home"></i>
+                        <span>На сайт</span>
+                    </a>
+                    <button onclick="logout()" class="bg-red-600 hover:bg-red-700 px-4 py-2 rounded">
+                        <i class="fas fa-sign-out-alt"></i> Выход
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="bg-white shadow-md">
+        <div class="container mx-auto px-4">
+            <div class="flex gap-1">
+                <button onclick="showSection('dashboard')" id="nav-dashboard" class="nav-btn active px-6 py-3 border-b-2 border-blue-600 text-blue-600 font-semibold">
+                    <i class="fas fa-dashboard"></i> Дашборд
+                </button>
+                <button onclick="showSection('products')" id="nav-products" class="nav-btn px-6 py-3 border-b-2 border-transparent hover:border-gray-300">
+                    <i class="fas fa-box"></i> Товары
+                </button>
+                <button onclick="showSection('orders')" id="nav-orders" class="nav-btn px-6 py-3 border-b-2 border-transparent hover:border-gray-300">
+                    <i class="fas fa-shopping-cart"></i> Заказы
+                </button>
+                <button onclick="showSection('users')" id="nav-users" class="nav-btn px-6 py-3 border-b-2 border-transparent hover:border-gray-300">
+                    <i class="fas fa-users"></i> Пользователи
+                </button>
+                <button onclick="showSection('stats')" id="nav-stats" class="nav-btn px-6 py-3 border-b-2 border-transparent hover:border-gray-300">
+                    <i class="fas fa-chart-bar"></i> Статистика
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mx-auto px-4 py-8">
+        <div id="section-dashboard" class="section">
+            <h2 class="text-3xl font-bold mb-6">Дашборд</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-gray-600 text-sm">Всего товаров</p>
+                            <p id="stat-total-products" class="text-3xl font-bold text-blue-600">0</p>
+                        </div>
+                        <div class="bg-blue-100 p-4 rounded-full">
+                            <i class="fas fa-box text-2xl text-blue-600"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-gray-600 text-sm">Активных заказов</p>
+                            <p id="stat-active-orders" class="text-3xl font-bold text-green-600">0</p>
+                        </div>
+                        <div class="bg-green-100 p-4 rounded-full">
+                            <i class="fas fa-shopping-cart text-2xl text-green-600"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-gray-600 text-sm">Пользователей</p>
+                            <p id="stat-total-users" class="text-3xl font-bold text-purple-600">0</p>
+                        </div>
+                        <div class="bg-purple-100 p-4 rounded-full">
+                            <i class="fas fa-users text-2xl text-purple-600"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <p class="text-gray-600 text-sm">Общая сумма</p>
+                            <p id="stat-total-revenue" class="text-3xl font-bold text-orange-600">0 сум</p>
+                        </div>
+                        <div class="bg-orange-100 p-4 rounded-full">
+                            <i class="fas fa-money-bill-wave text-2xl text-orange-600"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-md p-6">
+                <h3 class="text-xl font-bold mb-4">Последние заказы</h3>
+                <div id="recent-orders" class="space-y-4">
+                </div>
+            </div>
+        </div>
+
+        <div id="section-products" class="section hidden">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-3xl font-bold">Товары</h2>
+                <button onclick="showProductModal()" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded flex items-center gap-2">
+                    <i class="fas fa-plus"></i> Добавить товар
+                </button>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-md p-4 mb-6">
+                <div class="flex gap-4">
+                    <input type="text" id="product-search" placeholder="Поиск товаров..." 
+                        class="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                    <select id="product-category-filter" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                        <option value="">Все категории</option>
+                    </select>
+                </div>
+            </div>
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">ID</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Изображение</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Название</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Категория</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Цена</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Скидка</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Остаток</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody id="products-table-body" class="bg-white divide-y divide-gray-200">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="section-orders" class="section hidden">
+            <h2 class="text-3xl font-bold mb-6">Заказы</h2>
+            
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">ID заказа</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Пользователь</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Товары</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Сумма</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Дата</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Статус</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody id="orders-table-body" class="bg-white divide-y divide-gray-200">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="section-users" class="section hidden">
+            <h2 class="text-3xl font-bold mb-6">Пользователи</h2>
+            
+            <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">ID</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Фото</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Имя</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Email</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Телефон</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Адрес</th>
+                                <th class="px-6 py-3 text-left text-xs font-medium text-gray-700 uppercase">Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody id="users-table-body" class="bg-white divide-y divide-gray-200">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div id="section-stats" class="section hidden">
+            <h2 class="text-3xl font-bold mb-6">Статистика</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="text-xl font-bold mb-4">Продажи по категориям</h3>
+                    <div id="category-chart" class="space-y-4">
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h3 class="text-xl font-bold mb-4">Топ товары</h3>
+                    <div id="top-products" class="space-y-4">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="product-modal" class="fixed inset-0 bg-black bg-opacity-50 hidden z-50 flex items-center justify-center">
+        <div class="bg-white rounded-lg p-8 max-w-2xl w-full mx-4 max-h-[90vh] overflow-y-auto">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-2xl font-bold" id="modal-title">Добавить товар</h3>
+                <button onclick="closeProductModal()" class="text-gray-500 hover:text-gray-700">
+                    <i class="fas fa-times text-2xl"></i>
+                </button>
+            </div>
+            
+            <form id="product-form" onsubmit="saveProduct(event)" class="space-y-4">
+                <input type="hidden" id="product-id">
+                
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Название</label>
+                    <input type="text" id="product-name" required 
+                        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                </div>
+                
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Цена (сум)</label>
+                        <input type="number" id="product-price" required 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Скидка (%)</label>
+                        <input type="number" id="product-discount" min="0" max="100" 
+                            class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                    </div>
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Категория</label>
+                    <input type="text" id="product-category" required 
+                        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">URL изображения</label>
+                    <input type="url" id="product-image" required 
+                        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Остаток</label>
+                    <input type="number" id="product-stock" min="0" required 
+                        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                </div>
+                
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Описание</label>
+                    <textarea id="product-description" rows="4" 
+                        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500"></textarea>
+                </div>
+                
+                <div class="flex gap-4">
+                    <button type="submit" class="flex-1 bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded">
+                        Сохранить
+                    </button>
+                    <button type="button" onclick="closeProductModal()" class="flex-1 bg-gray-300 hover:bg-gray-400 text-gray-700 px-6 py-2 rounded">
+                        Отмена
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
+

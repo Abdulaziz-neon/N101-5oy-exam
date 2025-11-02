@@ -1,0 +1,312 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Болгарка (УШМ) 180 мм Metabo WEPBA 19-180",
+      "price": 4194000,
+      "originalPrice": 4800000,
+      "discount": 13,
+      "image": "https://via.placeholder.com/300x300?text=Angle+Grinder",
+      "rating": 4,
+      "inStock": true,
+      "category": "Инструменты"
+    },
+    {
+      "id": 2,
+      "name": "Небулайзер Ulaizer Air+ VP-D2",
+      "price": 550000,
+      "originalPrice": 650000,
+      "discount": 15,
+      "image": "https://via.placeholder.com/300x300?text=Nebulizer",
+      "rating": 5,
+      "inStock": true,
+      "category": "Медицина"
+    },
+    {
+      "id": 3,
+      "name": "Строительный фен Hikoki RH650V",
+      "price": 1100000,
+      "originalPrice": 1300000,
+      "discount": 15,
+      "image": "https://via.placeholder.com/300x300?text=Heat+Gun",
+      "rating": 4,
+      "inStock": false,
+      "category": "Инструменты"
+    },
+    {
+      "id": 4,
+      "name": "Ноутбук Lenovo IdeaPad Gaming 3 16\" AMD Ryzen-7",
+      "price": 14750000,
+      "originalPrice": 16500000,
+      "discount": 11,
+      "image": "https://via.placeholder.com/300x300?text=Laptop",
+      "rating": 5,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 5,
+      "name": "Ударная дрель Metabo SBE 650",
+      "price": 1020000,
+      "originalPrice": 1200000,
+      "discount": 15,
+      "image": "https://via.placeholder.com/300x300?text=Drill",
+      "rating": 4,
+      "inStock": true,
+      "category": "Инструменты"
+    },
+    {
+      "id": 6,
+      "name": "Паркетный лак 13 кг Sobsan Sobvernik Parket",
+      "price": 800000,
+      "originalPrice": 950000,
+      "discount": 16,
+      "image": "https://via.placeholder.com/300x300?text=Lacquer",
+      "rating": 3,
+      "inStock": true,
+      "category": "Стройматериалы"
+    },
+    {
+      "id": 7,
+      "name": "Беспроводные наушники Remax RB-620НВ черный",
+      "price": 320000,
+      "originalPrice": 410000,
+      "discount": 22,
+      "image": "https://via.placeholder.com/300x300?text=Headphones",
+      "rating": 4,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 8,
+      "name": "Беспроводная клавиатура Yesido KB10",
+      "price": 200000,
+      "originalPrice": 250000,
+      "discount": 20,
+      "image": "https://via.placeholder.com/300x300?text=Keyboard",
+      "rating": 4,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 9,
+      "name": "Смарт-часы 2.5\" Haino Teko RW-33 черный",
+      "price": 335000,
+      "originalPrice": 450000,
+      "discount": 26,
+      "image": "https://via.placeholder.com/300x300?text=Smartwatch",
+      "rating": 4,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 10,
+      "name": "Смартфон Xiaomi Mi 11T 6.67\" 128GB небесный",
+      "price": 3840000,
+      "originalPrice": 4990000,
+      "discount": 23,
+      "image": "https://via.placeholder.com/300x300?text=Smartphone",
+      "rating": 5,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 11,
+      "name": "Зарядное устройство 18В Stanley SC201-RU",
+      "price": 355000,
+      "originalPrice": 420000,
+      "discount": 15,
+      "image": "https://via.placeholder.com/300x300?text=Charger",
+      "rating": 4,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 12,
+      "name": "Смарт-часы 1.32\" Zeblaze Stratos 2 Meteorite Black",
+      "price": 540000,
+      "originalPrice": 660000,
+      "discount": 18,
+      "image": "https://via.placeholder.com/300x300?text=Smartwatch+2",
+      "rating": 4,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 13,
+      "name": "Тепловая пушка Alteco TVC 2000",
+      "price": 540000,
+      "originalPrice": 620000,
+      "discount": 13,
+      "image": "https://via.placeholder.com/300x300?text=Heat+Gun+2",
+      "rating": 4,
+      "inStock": false,
+      "category": "Инструменты"
+    },
+    {
+      "id": 14,
+      "name": "Шуруповерт Bosch GSR 12V-15",
+      "price": 1890000,
+      "originalPrice": 2200000,
+      "discount": 14,
+      "image": "https://via.placeholder.com/300x300?text=Screwdriver",
+      "rating": 5,
+      "inStock": true,
+      "category": "Инструменты"
+    },
+    {
+      "id": 15,
+      "name": "Перфоратор Makita HR2470",
+      "price": 2450000,
+      "originalPrice": 2800000,
+      "discount": 12,
+      "image": "https://via.placeholder.com/300x300?text=Perforator",
+      "rating": 5,
+      "inStock": true,
+      "category": "Инструменты"
+    },
+    {
+      "id": 16,
+      "name": "Планшет Samsung Galaxy Tab S9",
+      "price": 12500000,
+      "originalPrice": 14500000,
+      "discount": 14,
+      "image": "https://via.placeholder.com/300x300?text=Tablet",
+      "rating": 5,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 17,
+      "name": "Беспроводная мышь Logitech MX Master 3",
+      "price": 850000,
+      "originalPrice": 1100000,
+      "discount": 23,
+      "image": "https://via.placeholder.com/300x300?text=Mouse",
+      "rating": 5,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 18,
+      "name": "Монитор LG 27\" 4K Ultra HD",
+      "price": 6800000,
+      "originalPrice": 8200000,
+      "discount": 17,
+      "image": "https://via.placeholder.com/300x300?text=Monitor",
+      "rating": 4,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 19,
+      "name": "Веб-камера Logitech C920 HD Pro",
+      "price": 420000,
+      "originalPrice": 550000,
+      "discount": 24,
+      "image": "https://via.placeholder.com/300x300?text=Webcam",
+      "rating": 5,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 20,
+      "name": "Блок питания Corsair RM850x 850W",
+      "price": 1650000,
+      "originalPrice": 1950000,
+      "discount": 15,
+      "image": "https://via.placeholder.com/300x300?text=PSU",
+      "rating": 5,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 21,
+      "name": "SSD накопитель Samsung 1TB NVMe",
+      "price": 1200000,
+      "originalPrice": 1500000,
+      "discount": 20,
+      "image": "https://via.placeholder.com/300x300?text=SSD",
+      "rating": 5,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 22,
+      "name": "Оперативная память Kingston 16GB DDR4",
+      "price": 850000,
+      "originalPrice": 1050000,
+      "discount": 19,
+      "image": "https://via.placeholder.com/300x300?text=RAM",
+      "rating": 4,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 23,
+      "name": "Видеокарта NVIDIA RTX 4060",
+      "price": 12500000,
+      "originalPrice": 14800000,
+      "discount": 16,
+      "image": "https://via.placeholder.com/300x300?text=GPU",
+      "rating": 5,
+      "inStock": false,
+      "category": "Электроника"
+    },
+    {
+      "id": 24,
+      "name": "Микрофон Blue Yeti USB",
+      "price": 3200000,
+      "originalPrice": 3900000,
+      "discount": 18,
+      "image": "https://via.placeholder.com/300x300?text=Microphone",
+      "rating": 5,
+      "inStock": true,
+      "category": "Электроника"
+    },
+    {
+      "id": 25,
+      "name": "Колонки JBL Charge 5",
+      "price": 1850000,
+      "originalPrice": 2300000,
+      "discount": 20,
+      "image": "https://via.placeholder.com/300x300?text=Speaker",
+      "rating": 5,
+      "inStock": true,
+      "category": "Электроника"
+    }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "title": "Виброметры для двигателей и механизмов",
+      "date": "13.06.2023",
+      "image": "https://via.placeholder.com/400x250?text=Vibrometer"
+    },
+    {
+      "id": 2,
+      "title": "Частотный преобразователь — что такое и для чего он нужен",
+      "date": "12.06.2023",
+      "image": "https://via.placeholder.com/400x250?text=Frequency+Converter"
+    },
+    {
+      "id": 3,
+      "title": "Зачем нужен такой прибор, как лазерный тахометр?",
+      "date": "11.06.2023",
+      "image": "https://via.placeholder.com/400x250?text=Tachometer"
+    },
+    {
+      "id": 4,
+      "title": "Люксометр - Измеритель яркости и освещённости",
+      "date": "10.04.2023",
+      "image": "https://via.placeholder.com/400x250?text=Luxmeter"
+    },
+    {
+      "id": 5,
+      "title": "Термометр для измерения температуры объекта",
+      "date": "09.04.2023",
+      "image": "https://via.placeholder.com/400x250?text=Thermometer"
+    }
+  ]
+}
+
